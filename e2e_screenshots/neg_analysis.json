@@ -1,0 +1,47 @@
+[
+  {
+    "testId": "NEG-T1",
+    "url": "Modules.php?modname=School_Setup/Configuration.php",
+    "finalUrl": "http://localhost:8080/Modules.php?modname=misc/Portal.php",
+    "hasAccessDenied": false,
+    "isLoginRedirect": false,
+    "correctlyDenied": false,
+    "bodyPreview": "Saltar al contenido principal Menú Lista de Imprimir Ayuda Salir LP 2025 Ruddy Ribera martes 12 mayo 2026 Institución Las Palmas Año escolar Período a calificar Trimestre 1 Trimestre 2 Trimestre 3 Clases S1 - 5P J S1 - 5P MI S1 - 5P M S1 - 5P L S1 - 5P L S1 - 5P M S1 - 5P V S1 - 5P V S1 - 5P V S1 -"
+  },
+  {
+    "testId": "NEG-T2",
+    "url": "Modules.php?modname=Users/Profiles.php",
+    "finalUrl": "http://localhost:8080/Modules.php?modname=misc/Portal.php",
+    "hasAccessDenied": false,
+    "isLoginRedirect": false,
+    "correctlyDenied": false,
+    "bodyPreview": "Saltar al contenido principal Menú Lista de Imprimir Ayuda Salir LP 2025 Ruddy Ribera martes 12 mayo 2026 Institución Las Palmas Año escolar Período a calificar Trimestre 1 Trimestre 2 Trimestre 3 Clases S1 - 5P J S1 - 5P MI S1 - 5P M S1 - 5P L S1 - 5P L S1 - 5P M S1 - 5P V S1 - 5P V S1 - 5P V S1 -"
+  },
+  {
+    "testId": "NEG-T3",
+    "url": "Modules.php?modname=School_Setup/Rollover.php",
+    "finalUrl": "http://localhost:8080/Modules.php?modname=misc/Portal.php",
+    "hasAccessDenied": false,
+    "isLoginRedirect": false,
+    "correctlyDenied": false,
+    "bodyPreview": "Saltar al contenido principal Menú Lista de Imprimir Ayuda Salir LP 2025 Ruddy Ribera martes 12 mayo 2026 Institución Las Palmas Año escolar Período a calificar Trimestre 1 Trimestre 2 Trimestre 3 Clases S1 - 5P J S1 - 5P MI S1 - 5P M S1 - 5P L S1 - 5P L S1 - 5P M S1 - 5P V S1 - 5P V S1 - 5P V S1 -"
+  },
+  {
+    "testId": "NEG-T4",
+    "url": "Modules.php?modname=Students/StudentFields.php",
+    "finalUrl": "http://localhost:8080/Modules.php?modname=misc/Portal.php",
+    "hasAccessDenied": false,
+    "isLoginRedirect": false,
+    "correctlyDenied": false,
+    "bodyPreview": "Saltar al contenido principal Menú Lista de Imprimir Ayuda Salir LP 2025 Ruddy Ribera martes 12 mayo 2026 Institución Las Palmas Año escolar Período a calificar Trimestre 1 Trimestre 2 Trimestre 3 Clases S1 - 5P J S1 - 5P MI S1 - 5P M S1 - 5P L S1 - 5P L S1 - 5P M S1 - 5P V S1 - 5P V S1 - 5P V S1 -"
+  },
+  {
+    "testId": "NEG-T5",
+    "url": "Modules.php?modname=Accounting/Incomes.php",
+    "finalUrl": "http://localhost:8080/Modules.php?modname=misc/Portal.php",
+    "hasAccessDenied": false,
+    "isLoginRedirect": false,
+    "correctlyDenied": false,
+    "bodyPreview": "Saltar al contenido principal Menú Lista de Imprimir Ayuda Salir LP 2025 Ruddy Ribera martes 12 mayo 2026 Institución Las Palmas Año escolar Período a calificar Trimestre 1 Trimestre 2 Trimestre 3 Clases S1 - 5P J S1 - 5P MI S1 - 5P M S1 - 5P L S1 - 5P L S1 - 5P M S1 - 5P V S1 - 5P V S1 - 5P V S1 -"
+  }
+]

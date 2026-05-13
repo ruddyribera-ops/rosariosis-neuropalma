@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "rosariosis",
+      "runtimeExecutable": "echo",
+      "runtimeArgs": ["Server already running on port 8080"],
+      "port": 8080
+    }
+  ]
+}
